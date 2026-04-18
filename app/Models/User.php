@@ -8,10 +8,19 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
+// penamaan model
+// ikuti aturan dari laravel
+// jamak untuk nama tabel, tunggalnya untuk nama model
+// tabel: users, model: User
 class User extends Authenticatable
 {
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
+
+    // protected $table = 'users'; // merujuk ke tabel users
+    // protected $primaryKey = 'npm';
+    // public $incrementing = false;
+    // protected $keyType = 'int';
 
     /**
      * The attributes that are mass assignable.

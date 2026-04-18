@@ -24,7 +24,7 @@ return new class extends Migration
 
             $table->foreign('bookshelf_id')
                   ->references('id')
-                  ->on("bookshelf")
+                  ->on("bookshelves")
                   ->onUpdate('cascade')
                   ->onDelete('cascade');
         });

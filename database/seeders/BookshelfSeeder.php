@@ -13,21 +13,9 @@ class BookshelfSeeder extends Seeder
      */
     public function run(): void
     {
-        DB::table('bookshelf')->insert([
+        DB::table('bookshelves')->insert([
             'code' => 'MLK019',
             'name' => "Rak 2"
-        ]);
-        DB::table('bookshelf')->insert([
-            'code' => 'MLK020',
-            'name' => "Rak 3"
-        ]);
-        DB::table('bookshelf')->insert([
-            'code' => 'MLK021',
-            'name' => "Rak 4"
-        ]);
-        DB::table('bookshelf')->insert([
-            'code' => 'MLK022',
-            'name' => "Rak 5"
         ]);
     }
 }
