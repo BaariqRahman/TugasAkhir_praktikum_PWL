@@ -18,17 +18,20 @@ class User extends Authenticatable
     use HasFactory, Notifiable;
 
     // protected $table = 'users'; // merujuk ke tabel users
-    // protected $primaryKey = 'npm';
-    // public $incrementing = false;
-    // protected $keyType = 'int';
+    protected $primaryKey = 'npm';
+    public $incrementing = false;
+    protected $keyType = 'int';
 
     /**
      * The attributes that are mass assignable.
      *
      * @var list<string>
      */
-    protected $fillable = [
-        'name',
+     protected $fillable = [
+        'npm',
+        'username',
+        'first_name',
+        'last_name',
         'email',
         'password',
     ];
