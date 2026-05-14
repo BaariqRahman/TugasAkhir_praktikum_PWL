@@ -41,7 +41,12 @@
                         <x-input-error class="mt-2" :messages="$errors->get('city')" />
                     </div>
  
-                   
+                   <div class="max-w-xl">
+                        <x-input-label for="category" value="Kategori"/>
+                        <x-text-input id="category" type="text" name="category"
+                        class="mt-1 block w-full"
+                        value="{{ old('category')}}" required/>
+                    </div>
  
                     <div class="max-w-xl">
                         <x-input-label for="bookshelf" value="Kategori Rak Buku"/>
